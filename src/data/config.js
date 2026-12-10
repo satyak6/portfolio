@@ -7,7 +7,7 @@ export const projects = [
    image:'/projects/controlplane.webp', github:'https://github.com/satyak6/controlplane-ai', demo:'https://controlplane-ai-am59.vercel.app/', caseStudy:'#deep-controlplane' },
  { id:'jobprep', n:'02', name:'JobPrep AI', title:'AI-Powered Job Preparation Platform', status:null,
    desc:'A full-stack platform for personalized interview preparation and skill assessment.',
-   stack:['React','Node.js','Express','MongoDB','JWT','Gemini API'], image:'', github:'https://github.com/satyak6/ai-interview-prep', demo:'', caseStudy:'#deep-jobprep' },
+   stack:['React','Node.js','Express','MongoDB','JWT','Gemini API'], image:'public/projects/jobprep.webp', github:'https://github.com/satyak6/ai-interview-prep', demo:'https://prepwise-7vypike2o-satya22.vercel.app/login', caseStudy:'#deep-jobprep' },
  { id:'agency', n:'03', name:'Agency Manager', title:'Agency Management System', status:'In Development',
    desc:'A freelance project: a centralised workspace for client records, leads, payment tracking, project deliverables, deadlines, and editor assignments.',
    stack:['React','Vite','Tailwind CSS','Firebase Auth','Cloud Firestore'], image:'/projects/agency.webp', github:'https://github.com/satyak6/agency-management-system', demo:'https://agency-management-system-psi.vercel.app/', caseStudy:'#deep-agency' },
