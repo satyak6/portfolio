@@ -16,7 +16,7 @@ function Shapes({ mobile, still }) {
   </group></Float>;
 }
 export default function Sculpture({ mobile, still }) {
-  return <Canvas dpr={mobile ? [1, 1.25] : [1, 1.75]} camera={{ position: [0, 0, 6.5], fov: 42 }} gl={{ antialias: !mobile, alpha: true }}>
+  return <Canvas eventSource={document.documentElement} eventPrefix="client" dpr={mobile ? [1, 1.25] : [1, 1.75]} camera={{ position: [0, 0, 6.5], fov: 42 }} gl={{ antialias: !mobile, alpha: true }}>
     <ambientLight intensity={.3} /><directionalLight position={[4, 5, 3]} intensity={1.4} color="#C4B5FD" />
     <Shapes mobile={mobile} still={still} />
     <Environment resolution={mobile ? 64 : 256}><Lightformer intensity={3} color="#A78BFA" position={[0, 4, -4]} scale={[8, 2, 1]} />

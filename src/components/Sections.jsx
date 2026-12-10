@@ -1,12 +1,12 @@
 import { useState } from 'react'; import { Github, BookOpen, ChevronDown, ImageIcon, ArrowUp, Mail, Linkedin, FileText, ExternalLink } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion'; import Reveal, { Ext } from './Reveal'; import { projects, deepDives, skills, links } from '../data/config';
+import { motion, AnimatePresence } from 'framer-motion'; import Reveal, { Ext } from './Reveal'; import Tilt from './Tilt'; import { projects, deepDives, skills, links } from '../data/config';
 const Head = ({ t, s }) => <Reveal className="mb-12"><h2 className="h2">{t}</h2>{s && <p className="mt-4 max-w-xl text-sub">{s}</p>}</Reveal>;
 const Status = ({ s }) => s && <span className="rounded-full border border-hi/40 bg-accent/10 px-2.5 py-0.5 font-mono text-[11px] text-hi">{s}</span>;
 
 export function Projects() {
   return <section id="projects" className="wrap py-28"><Head t="Selected projects." s="A selection of software I've built and worked on." />
     <div className="grid gap-6 md:grid-cols-2">{projects.map(p =>
-      <Reveal key={p.id} className={p.featured ? 'md:col-span-2' : ''}><article className="group h-full overflow-hidden rounded-2xl border border-line bg-card transition duration-300 hover:border-accent/50 hover:shadow-[0_0_60px_-25px_#A78BFA]">
+      <Reveal key={p.id} className={p.featured ? 'md:col-span-2' : ''}><Tilt className="h-full"><article className="group h-full overflow-hidden rounded-2xl border border-line bg-card transition duration-300 hover:border-accent/50 hover:shadow-[0_0_60px_-25px_#A78BFA]">
         <div className={`relative overflow-hidden bg-surface ${p.featured ? 'aspect-[21/9]' : 'aspect-video'}`}>
           {p.image ? <img src={p.image} alt={`${p.title} screenshot`} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
           : <div className="grid h-full place-items-center text-center text-mute transition duration-500 group-hover:scale-[1.03]"><div><ImageIcon className="mx-auto mb-2" size={28} /><p className="font-mono text-xs">{p.name} screenshot</p></div></div>}
@@ -20,7 +20,7 @@ export function Projects() {
             {p.demo && <a href={p.demo} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-accent hover:text-hi"><ExternalLink size={16} />Live demo</a>}
             <Ext href={p.github} className="inline-flex items-center gap-2 text-ink hover:text-accent"><Github size={16} />GitHub</Ext>
             <a href={p.caseStudy} className="inline-flex items-center gap-2 text-ink hover:text-accent"><BookOpen size={16} />Development overview</a>
-          </div></div></article></Reveal>)}</div></section>;
+          </div></div></article></Tilt></Reveal>)}</div></section>;
 }
 
 function Diagram({ nodes }) {
