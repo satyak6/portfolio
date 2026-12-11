@@ -2,9 +2,9 @@ import { useRef, useState } from 'react';
 import { motion, useMotionValue, useSpring, useTransform, useReducedMotion } from 'framer-motion';
 import { links } from '../data/config';
 
-export default function PhotoCard() {
+export default function PhotoCard({ src = links.photo }) {
   const still = useReducedMotion();
-  const [broken, setBroken] = useState(!links.photo);
+  const [broken, setBroken] = useState(!src);
   const area = useRef(null);
   const mx = useMotionValue(.5), my = useMotionValue(.5);
   const sx = useSpring(mx, { stiffness: 140, damping: 18 }), sy = useSpring(my, { stiffness: 140, damping: 18 });
@@ -27,8 +27,8 @@ export default function PhotoCard() {
           {broken
             ? <div className="grid h-full w-full place-items-center bg-gradient-to-br from-surface to-card text-center">
                 <div><p className="font-display text-7xl font-semibold text-hi">SK<span className="text-accent">.</span></p>
-                  {import.meta.env.DEV && <p className="mt-3 px-4 font-mono text-[10px] text-mute">Add your photo at public/photo.jpg</p>}</div></div>
-            : <img src={links.photo} alt="Satya Kailasa" onError={() => setBroken(true)} className="h-full w-full object-cover object-top" draggable={false} />}
+                  {import.meta.env.DEV && <p className="mt-3 px-4 font-mono text-[10px] text-mute">Photo not found – check src/assets/profile.webp</p>}</div></div>
+            : <img src={src} alt="Satya Kailasa" onError={() => setBroken(true)} className="h-full w-full object-cover object-top" draggable={false} />}
           <motion.div className="pointer-events-none absolute inset-0" style={{ background: glare }} aria-hidden />
           <div className="pointer-events-none absolute inset-0 rounded-3xl ring-1 ring-inset ring-white/10" aria-hidden />
         </div>
