@@ -8,7 +8,7 @@ export const projects = [
  { id:'jobprep', n:'02', name:'JobPrep AI', title:'AI-Powered Job Preparation Platform', status:null,
    desc:'A full-stack platform for personalized interview preparation and skill assessment.',
    stack:['React','Node.js','Express','MongoDB','JWT','Gemini API'], image:'/projects/jobprep.webp', github:'https://github.com/satyak6/ai-interview-prep', demo:'https://prepwise-7vypike2o-satya22.vercel.app/login', caseStudy:'#deep-jobprep' },
- { id:'agency', n:'03', name:'Agency Manager', title:'Agency Management System', status:'In Development',
+ { id:'agency', n:'03', name:'Agency Manager', title:'Agency Management System',
    desc:'A freelance project: a centralised workspace for client records, leads, payment tracking, project deliverables, deadlines, and editor assignments.',
    stack:['React','Vite','Tailwind CSS','Firebase Auth','Cloud Firestore'], image:'/projects/agency.webp', github:'https://github.com/satyak6/agency-management-system', demo:'https://agency-management-system-psi.vercel.app/', caseStudy:'#deep-agency' },
 ];
@@ -25,12 +25,12 @@ export const deepDives = [
    Implementation:'Uploaded resumes are analysed with Gemini to extract skills and identify strengths and gaps. Prompt-engineered workflows then generate tailored interview questions and preparation recommendations. Users sign up with bcrypt-hashed passwords and receive JWTs that protect private routes.',
    'Technical challenges':'Turning free-form model output into structured recommendations the UI can render, and separating public from protected API routes cleanly.',
    Outcome:'Users get personalised preparation guidance saved to their account.' } },
- { id:'agency', name:'Agency Management System', status:'In Development',
+ { id:'agency', name:'Agency Management System',
    steps:{ Problem:'Agencies track clients, payments, deliverables, and editor assignments across scattered sheets and chats.',
    Architecture:'React + Vite client using Firebase Authentication and Cloud Firestore directly, with no custom backend.',
    Implementation:'Google sign-in, records for clients and leads, payment and editor-payment tracking, and dashboards for revenue, expenses, and content production.',
    'Technical challenges':'Modelling Firestore collections so dashboard aggregates stay cheap to read.',
-   Outcome:'Core workflows are being built; this project is still in development.' } },
+   Outcome:'Core workflows are being built.' } },
 ];
 export const skills = { Languages:['C++','C','Python','JavaScript'], Frontend:['React.js','HTML','CSS','Vite','Tailwind CSS'],
  Backend:['Node.js','Express.js','FastAPI','REST APIs'], Databases:['MongoDB','SQLite','SQLAlchemy','Cloud Firestore'],
