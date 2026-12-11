@@ -3,7 +3,7 @@ import { useReducedMotion } from 'framer-motion';
 import { Download } from 'lucide-react';
 import { links } from '../data/config';
 import PhotoCard from './PhotoCard';
-import profilePhoto from '../assets/profile.webp';
+import profilePhoto from '../assets/photo.jpg';
 
 const Sculpture = lazy(() => import('./Sculpture'));
 
